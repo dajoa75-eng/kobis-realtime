@@ -1,4 +1,4 @@
 OK
-rows=148
-kobis_realtime_2026-12-19_0429.csv
-kobis_realtime_2026-12-19_0429.json
+rows=144
+kobis_realtime_2026-12-20_0400.csv
+kobis_realtime_2026-12-20_0400.json
